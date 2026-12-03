@@ -315,6 +315,7 @@ Install or disable them dynamically with the `/plugin` command — enabling you 
 - [wondelai-skills](https://github.com/wondelai/skills)
 - [agentkits-marketing](./plugins/agentkits-marketing)
 - [claude-code-marketing-skills](https://github.com/cognyai/claude-code-marketing-skills) - AI marketing skills: SEO Audit, Landing Page Review, Competitor Analysis, Ad Copy Writer, Lead Qualification. 5 free + premium via Cogny MCP
+- [synter](https://github.com/Synter-Media-AI/plugin) - Read-only ad reporting, audience discovery, and campaign planning across 43+ ad platforms over browser OAuth, with 27 skills and 3 agents on a hosted MCP. Install: `/plugin marketplace add Synter-Media-AI/plugin` then `/plugin install synter@synter`
 - [unslop](./plugins/unslop)
 - [claude-persona](./plugins/claude-persona)
 - [Pulse](https://septimlabs.com/pulse?utm_source=awesome-list&utm_campaign=ccplugins) - Claude Code sub-agent that scores your X (Twitter) drafts against the published [twitter/the-algorithm](https://github.com/twitter/the-algorithm) heavy-ranker weights (+75 `reply_engaged_by_author`, -74 `negative_feedback_v2`, link tax, etc.) **before** you post. Outputs a 0-100 score, 5-axis breakdown, ship/rewrite verdict, and 3-5 concrete rewrites cited to which axis lifts. Drops into `~/.claude/agents/pulse.md`. Open-source sample: [github.com/septimlabs-code/septim-agents-pack-sample](https://github.com/septimlabs-code/septim-agents-pack-sample). $49 founding rate thru Mon 2026-05-26 ($79 after). [septimlabs.com/pulse](https://septimlabs.com/pulse)
